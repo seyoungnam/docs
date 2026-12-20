@@ -11,6 +11,12 @@ A rate limiter controls how many requests a client can make within a specific ti
 - **Scale to 1M RPS**: consistent hashing
 - **High availability & Fault tolerance**: Master-Replica structure on Redis
 
+**Key Metrics**
+
+- **Rejection rate**: Measure how many requests are allowed versus rejected. An unexpected spike could indicate abusive traffic or an incorrectly configured limit.
+- **P99 decision latency**: slow Redis operations can directly increase API gateway latency.
+- **Error and timeout rate**: This tells us whether the rate limiter can reliably reach Redis.
+
 ---
 
 ## Functional Requirements

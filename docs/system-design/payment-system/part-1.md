@@ -16,9 +16,8 @@ Payment processing systems like Stripe allow business (referred to throughout th
 
 ## Functional Requirements
 
-1. Merchants initiate payment requests (charge a customer for a specific amount).
-1. Users pay for products with cards.
-1. The Payment system provides status updates for payments to merchants.
+1. Merchants create PaymentIntent.
+1. Users pay via credit/debit card.
 1. Merchants view status updates for payments(`PENDING`, `SUCCESS`, `FAILED`).
 
 
@@ -26,11 +25,10 @@ Payment processing systems like Stripe allow business (referred to throughout th
 
 ## Non-Functional Requirements
 
-1. The system should be highly secure.
-1. Guarantee **durability** and **auditability** with no transaction data ever being lost, even in case of failures.
-1. Guarantee **transaction safety** and **financial integrity** despite the inherently asynchronous nature of external payment networks.
-1. Scalable to handle high transaction volume (10,000+ TPS) and potentially bursty traffic patterns.
-
+1. Highly secure
+1. CAP: **Transaction safety** and **financial integrity** despite the async, eventually consistent nature of the system (no double charges)
+1. **Strong durability**(auditability, no transaction data ever being lost)
+1. Scale to 10k TPS
 
 ---
 
