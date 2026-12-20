@@ -240,11 +240,10 @@ nav:
     - Dynamic programming: algo/dp.md
     - Greedy: algo/greedy.md
     - Recursion: algo/recursion.md
-
     - A* algorithm: algo/a-star.md
     - Binary Trees: algo/binary-trees.md
     - Loop: algo/loop.md
-  - LeetCode:
+  # - LeetCode:
     - Bit Manipulation:
       - 29. Divide Two Integers: leetcode/bit-manipulation/29-divide-two-integers.md
       - 190. Reverse Bits: leetcode/bit-manipulation/190-reverse-bits.md
@@ -555,67 +554,80 @@ nav:
       - 359. Logger Rate Limiter: leetcode/concurrency/359-logger-rate-limiter.md
       - 1117. Building H2O: leetcode/concurrency/1117-building-h2o.md
       - 1603. Design Parking System: leetcode/concurrency/1603-design-parking-system.md
-  - System Design:
-    - Rate Limiter:
-      - Requirements, Entities, High Level Design: system-design/rate-limiter/part-1.md
-      - Deep Dives: system-design/rate-limiter/part-2.md
-    - Distributed Cache:
-      - Requirements, Entities, High Level Design: system-design/distributed-cache/part-1.md
-      - Deep Dives: system-design/distributed-cache/part-2.md
-    - WhatsApp:
-      - Requirements, Entities, High Level Design: system-design/whatsapp/part-1.md
-      - Deep Dives: system-design/whatsapp/part-2.md
-    - YouTube Top K:
-      - Requirements, Entities, High Level Design: system-design/top-k/part-1.md
-      - Deep Dives: system-design/top-k/part-2.md
-    - Job Scheduler:
-      - Requirements, Entities, High Level Design: system-design/job-scheduler/part-1.md
-      - Deep Dives: system-design/job-scheduler/part-2.md
-    - Metrics Monitoring:
-      - Requirements, Entities, Data Flow, API: system-design/metrics-monitoring/part-1.md
-      - High Level Design: system-design/metrics-monitoring/part-2.md
-      - Deep Dives 1: system-design/metrics-monitoring/part-3.md
-      - Deep Dives 2: system-design/metrics-monitoring/part-4.md
-      - Deep Dives 3: system-design/metrics-monitoring/part-5.md
-      - Deep Dives 4: system-design/metrics-monitoring/part-6.md
-    - Feature Flag Service:
-      - Requirements, Entities, High Level Design: system-design/feature-flag/part-1.md
-      - Deep Dives: system-design/feature-flag/part-2.md
-    - Instagram:
-      - Requirements, Entities, High Level Design: system-design/instagram/part-1.md
-      - Deep Dives: system-design/instagram/part-2.md  
-    - Uber:
-      - Requirements, Entities, High Level Design: system-design/uber/part-1.md
-      - Deep Dives: system-design/uber/part-2.md  
-    - Local Delivery Service:
-      - Requirements, Entities, High Level Design: system-design/local-delivery-service/part-1.md
-      - Deep Dives: system-design/local-delivery-service/part-2.md
-    - Yelp:
-      - Requirements, Entities, High Level Design: system-design/yelp/part-1.md
-      - Deep Dives: system-design/yelp/part-2.md 
-    - Notification System:
-      - Requirements, Entities, High Level Design: system-design/notification-system/part-1.md
-      - Deep Dives: system-design/notification-system/part-2.md 
-    - Donation Service:
-      - Requirements, Entities, High Level Design: system-design/donation-service/part-1.md
-      - Deep Dives: system-design/donation-service/part-2.md  
-    - Payment System:
-      - Requirements, Entities, High Level Design: system-design/payment-system/part-1.md
-      - Deep Dives: system-design/payment-system/part-2.md  
-    - Flash Sale:
-      - Requirements, Entities, High Level Design: system-design/flash-sale/part-1.md
-      - Deep Dives: system-design/flash-sale/part-2.md  
-    - Online Auction:
-      - Requirements, Entities, High Level Design: system-design/online-auction/part-1.md
-      - Deep Dives: system-design/online-auction/part-2.md  
-    - FB Live Comments:
-      - Requirements, Entities, High Level Design: system-design/fb-live-comments/part-1.md
-      - Deep Dives: system-design/fb-live-comments/part-2.md  
-    - Core Concepts:
-      - Database Indexing: system-design/core-concepts/db-indexing.md
-    - Key Technologies:
-      - Kafka: system-design/key-technologies/kafka.md
-      - ZooKeeper: system-design/key-technologies/zookeeper.md
+  # - System Design:
+  #   - Grid System:
+  #     - Requirements, Entities, High Level Design: system-design/grid-system/grid-demand-response-dispatch.md
+  #   - Cloud IDE:
+  #     - Requirements, Entities, High Level Design: system-design/cloud-ide/part-1.md
+  #     - Deep Dives: system-design/cloud-ide/part-2.md
+  #   - Web Crawler:
+  #     - Requirements, Entities, High Level Design: system-design/web-crawler/part-1.md
+  #     - Deep Dives: system-design/web-crawler/part-2.md
+  #   - K8s Cross-Cluster Service Communication: system-design/k8s-cross-cluster-services/cross-cluster-service-communication.md
+  #   - Rate Limiter:
+  #     - Requirements, Entities, High Level Design: system-design/rate-limiter/part-1.md
+  #     - Deep Dives: system-design/rate-limiter/part-2.md
+  #   - Distributed Cache:
+  #     - Requirements, Entities, High Level Design: system-design/distributed-cache/part-1.md
+  #     - Deep Dives: system-design/distributed-cache/part-2.md
+  #   - WhatsApp:
+  #     - Requirements, Entities, High Level Design: system-design/whatsapp/part-1.md
+  #     - Deep Dives: system-design/whatsapp/part-2.md
+  #   - YouTube Top K:
+  #     - Requirements, Entities, High Level Design: system-design/top-k/part-1.md
+  #     - Deep Dives: system-design/top-k/part-2.md
+  #   - Job Scheduler:
+  #     - Requirements, Entities, High Level Design: system-design/job-scheduler/part-1.md
+  #     - Deep Dives: system-design/job-scheduler/part-2.md
+  #   - Metrics Monitoring:
+  #     - Requirements, Entities, Data Flow, API: system-design/metrics-monitoring/part-1.md
+  #     - High Level Design: system-design/metrics-monitoring/part-2.md
+  #     - Deep Dives 1: system-design/metrics-monitoring/part-3.md
+  #     - Deep Dives 2: system-design/metrics-monitoring/part-4.md
+  #     - Deep Dives 3: system-design/metrics-monitoring/part-5.md
+  #     - Deep Dives 4: system-design/metrics-monitoring/part-6.md
+  #   - Feature Flag Service:
+  #     - Requirements, Entities, High Level Design: system-design/feature-flag/part-1.md
+  #     - Deep Dives: system-design/feature-flag/part-2.md
+  #   - Instagram:
+  #     - Requirements, Entities, High Level Design: system-design/instagram/part-1.md
+  #     - Deep Dives: system-design/instagram/part-2.md  
+  #   - Uber:
+  #     - Requirements, Entities, High Level Design: system-design/uber/part-1.md
+  #     - Deep Dives: system-design/uber/part-2.md  
+  #   - Local Delivery Service:
+  #     - Requirements, Entities, High Level Design: system-design/local-delivery-service/part-1.md
+  #     - Deep Dives: system-design/local-delivery-service/part-2.md
+  #   - Yelp:
+  #     - Requirements, Entities, High Level Design: system-design/yelp/part-1.md
+  #     - Deep Dives: system-design/yelp/part-2.md 
+  #   - Notification System:
+  #     - Requirements, Entities, High Level Design: system-design/notification-system/part-1.md
+  #     - Deep Dives: system-design/notification-system/part-2.md 
+  #   - Donation Service:
+  #     - Requirements, Entities, High Level Design: system-design/donation-service/part-1.md
+  #     - Deep Dives: system-design/donation-service/part-2.md  
+  #   - Payment System:
+  #     - Requirements, Entities, High Level Design: system-design/payment-system/part-1.md
+  #     - Deep Dives: system-design/payment-system/part-2.md
+  #     - Payment Coffee Shop Ordering System: system-design/payment-system/payment-coffee-shop-ordering.md
+  #   - Flash Sale:
+  #     - Requirements, Entities, High Level Design: system-design/flash-sale/part-1.md
+  #     - Deep Dives: system-design/flash-sale/part-2.md  
+  #   - Online Auction:
+  #     - Requirements, Entities, High Level Design: system-design/online-auction/part-1.md
+  #     - Deep Dives: system-design/online-auction/part-2.md  
+  #   - FB Live Comments:
+  #     - Requirements, Entities, High Level Design: system-design/fb-live-comments/part-1.md
+  #     - Deep Dives: system-design/fb-live-comments/part-2.md  
+  #   - Core Concepts:
+  #     - Database Indexing: system-design/core-concepts/db-indexing.md
+  #   - Key Technologies:
+  #     - Kafka: system-design/key-technologies/kafka.md
+  #     - ZooKeeper: system-design/key-technologies/zookeeper.md
+  #   - Patterns:
+  #     - Scaling Reads: system-design/patterns/scaling-reads.md
+  #     - Scaling Writes: system-design/patterns/scaling-writes.md
  
 
 
